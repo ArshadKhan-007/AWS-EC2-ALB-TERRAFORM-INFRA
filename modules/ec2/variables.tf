@@ -10,14 +10,6 @@ variable "instance_type" {
   type = string
 }
 
-variable "public_subnet_1_id" {
-  type = string
-}
-
-variable "public_subnet_2_id" {
-  type = string
-}
-
 variable "ec2_sg_id" {
   type = string
 }
@@ -30,3 +22,10 @@ variable "ec2_root_volume_type" {
   type = string
 }
 
+variable "private_subnet_1_id" {
+  type = string
+}
+
+variable "private_subnet_2_id" {
+  type = string
+}

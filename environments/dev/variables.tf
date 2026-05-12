@@ -38,6 +38,12 @@ variable "ec2_root_volume_type" {
   type = string
 }
 
+variable "private_subnet_1_cidr" {
+  type = string
+}
 
+variable "private_subnet_2_cidr" {
+  type = string
+}
 
 
