@@ -1,0 +1,7 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.log
+*.pem
+environments/dev/terraform.tfvars
