@@ -34,4 +34,13 @@ resource "aws_instance" "ec2_2" {
   tags = {
     Name = "${var.environment}-ec2-2"
   }
+
+  root_block_device {
+    volume_size = var.ec2_root_volume_size
+    volume_type = var.ec2_root_volume_type
+
+    tags = {
+      Name = "${var.environment}-ec2-2-root"
+    }
+  }
 }
