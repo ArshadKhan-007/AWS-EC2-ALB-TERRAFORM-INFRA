@@ -46,4 +46,6 @@ variable "private_subnet_2_cidr" {
   type = string
 }
 
-
+variable "key_name" {
+  type = string
+}

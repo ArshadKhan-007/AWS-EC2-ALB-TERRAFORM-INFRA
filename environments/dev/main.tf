@@ -41,6 +41,8 @@ module "ec2" {
 
   ec2_root_volume_size = var.ec2_root_volume_size
   ec2_root_volume_type = var.ec2_root_volume_type
+
+  key_name = var.key_name
 }
 
 # ALB Module
